@@ -2,8 +2,8 @@ cask "genaicode" do
   arch arm: "arm64", intel: "x86_64"
 
   version "3.11.0"
-  sha256 arm:   "b48d2e9f993b5f52ddc7069b9c5a3f6d67661cfeccbdfa6214d639990670eb83",
-         intel: "eb870dee645021b96c02fef738f8e28a840858eeeb1d7c6684d00a72c504a337"
+  sha256 arm:   "f45965e786670cc47835b0b880ad80aa7de093bd05aadece1ba98fb027d6c86a",
+         intel: "9893e2f938b097bf76af72951aee59fcc50d388fdc828927346dad8670b745cd"
 
   url "https://github.com/gtanczyk/genaicode/releases/download/v#{version}/genaicode-#{version}-macos-#{arch}.dmg"
   name "Genaicode"
